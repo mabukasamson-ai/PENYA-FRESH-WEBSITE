@@ -1,10 +1,28 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="google-site-verification" content="F74v9YW7hvX-MET6_MU_mJb1PviWj_RwazkLpsaygRE" />
+<head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="F74v9YW7hvX-MET6_MU_mJb1PviWj_RwazkLpsaygRE" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Penya Fresh | Online Shop</title>
+<title>Penya Fresh | Boiled Eggs, Smokies, Juice & Printing in Mikindani, Mombasa</title>
+<meta name="description" content="Penya Fresh in Kijiweni, Mikindani, Mombasa. Boiled eggs, smokies, beef sausage, fresh juices, ice pops, photocopying and printing. Order on WhatsApp +254 701 509 254.">
+<link rel="canonical" href="https://mabukasamson-ai.github.io/PENYA-FRESH-WEBSITE/">
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"LocalBusiness",
+"name":"Penya Fresh",
+"description":"Boiled eggs, smokies, beef sausage, juices, ice pops, photocopying and printing services.",
+"telephone":"+254701509254",
+"url":"https://mabukasamson-ai.github.io/PENYA-FRESH-WEBSITE/",
+"address":{
+"@type":"PostalAddress",
+"streetAddress":"Kijiweni, Mikindani",
+"addressLocality":"Mombasa",
+"addressCountry":"KE"
+}
+}
+</script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#f4faf4;color:#222}
@@ -43,13 +61,15 @@ footer{background:#064d26;color:white;text-align:center;padding:22px;margin-top:
 <a href="#home">Home</a>
 <a href="#products">Products</a>
 <a href="#cart">My Basket</a>
+<a href="#payment">Payment</a>
 <a href="#contact">Contact</a>
 </nav>
 
 <section id="home">
-<h2>Welcome to Penya Fresh</h2>
+<h2>Welcome to Penya Fresh, Mikindani, Mombasa</h2>
 <p style="text-align:center">
-Enjoy fresh snacks, refreshing juices and affordable printing services.
+Enjoy boiled eggs, smokies, beef sausage, refreshing juices, ice pops and affordable
+photocopying and printing services in Mikindani, Mombasa.
 Order conveniently through WhatsApp!
 </p>
 </section>
@@ -70,6 +90,31 @@ Order conveniently through WhatsApp!
 ORDER ON WHATSAPP
 </button>
 </div>
+</section>
+
+<section id="payment">
+    <h2>Payment Methods</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <h3>NCBA Bank Paybill</h3>
+            <p class="price">880100</p>
+            <p>Account Number: 799886</p>
+        </div>
+
+        <div class="product">
+            <h3>M-PESA</h3>
+            <p class="price">0701 509 254</p>
+            <p>Pay for your order using M-PESA.</p>
+        </div>
+
+    </div>
+
+    <p style="text-align:center">
+        Please confirm your payment with Penya Fresh
+        before collecting your order.
+    </p>
 </section>
 
 <section id="contact">
@@ -204,27 +249,4 @@ showCart();
 </script>
 
 </body>
-</html><section id="payment">
-    <h2>Payment Methods</h2>
-
-    <div class="products">
-
-        <div class="product">
-            <h3>NCBA Bank Paybill</h3>
-            <p class="price">880100</p>
-            <p>Account Number: 799886</p>
-        </div>
-
-        <div class="product">
-            <h3>M-PESA</h3>
-            <p class="price">0701 509 254</p>
-            <p>Pay for your order using M-PESA.</p>
-        </div>
-
-    </div>
-
-    <p style="text-align:center">
-        Please confirm your payment with Penya Fresh
-        before collecting your order.
-    </p>
-</section>
+</html>

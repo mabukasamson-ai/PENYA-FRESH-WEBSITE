@@ -1,7 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><meta name="google-site-verification" content="F74v9YW7hvX-MET6_MU_mJb1PviWj_RwazkLpsaygRE" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Penya Fresh | Online Shop</title>

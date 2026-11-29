@@ -204,4 +204,27 @@ showCart();
 </script>
 
 </body>
-</html>
+</html><section id="payment">
+    <h2>Payment Methods</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <h3>NCBA Bank Paybill</h3>
+            <p class="price">880100</p>
+            <p>Account Number: 799886</p>
+        </div>
+
+        <div class="product">
+            <h3>M-PESA</h3>
+            <p class="price">0701 509 254</p>
+            <p>Pay for your order using M-PESA.</p>
+        </div>
+
+    </div>
+
+    <p style="text-align:center">
+        Please confirm your payment with Penya Fresh
+        before collecting your order.
+    </p>
+</section>
